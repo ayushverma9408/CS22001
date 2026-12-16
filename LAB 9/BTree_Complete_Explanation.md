@@ -30,6 +30,26 @@ When inserting:
 
 This is the top-down insertion method.
 
+### Small insertion walkthrough (root split)
+Insert the first six keys from the practice sequence: 7, 28, 16, 3, 30, 17.
+
+After the first five insertions, the root is full:
+`[3 | 7 | 16 | 28 | 30]`
+
+Before inserting 17, split the full root:
+- Promote median key 16 to a new root.
+- Left child becomes `[3 | 7]`.
+- Right child becomes `[28 | 30]`.
+
+Then insert 17 into the correct non-full child:
+```text
+             [16]
+            /    \\
+        [3 | 7] [17 | 28 | 30]
+```
+
+This illustrates why a full root is split before descending. Later insertions in the complete sequence also cause non-root child splits.
+
 ## 3. Deletion — all important cases
 
 Before descending into a child with only the minimum 2 keys, ensure it has enough keys to safely continue.
@@ -65,15 +85,20 @@ Then delete in this exact order:
 
 `6, 25, 17, 1, 14, 4, 30, 27, 11, 34, 31, 5, 33, 29, 16, 12, 8, 15, 20, 9, 19, 18, 24, 23, 13, 22, 28, 26, 2, 10, 35, 32, 21, 3, 7`
 
-This sequence exercises:
-- Leaf deletion: delete 6.
-- Borrow from left sibling: delete 25.
-- Borrow from right sibling: delete 14.
-- Internal key replacement by predecessor: delete 27.
-- Internal key replacement by successor: delete 31.
-- Internal-key deletion by merging its two minimum-size children: delete 26.
-- Merging before descending: delete 1.
-- Root contraction: occurs during the later deletions, including when the final key is removed.
+The following selected deletions demonstrate the major cases (a deletion can trigger a rebalancing step before the actual key is removed):
+
+| Delete key | Case demonstrated |
+|---:|---|
+| 6 | Delete directly from a leaf |
+| 25 | Borrow/rotate a key from the left sibling before descending |
+| 14 | Borrow/rotate a key from the right sibling before descending |
+| 1 | Merge siblings before descending into a minimum-size child |
+| 27 | Delete an internal key using its inorder predecessor |
+| 31 | Delete an internal key using its inorder successor |
+| 26 | Delete an internal key by merging its two minimum-size children |
+| 29, 35, and eventually 7 | Root contraction occurs as the tree height decreases; deleting the final key makes the tree empty |
+
+The full deletion sequence also repeats several of these cases, so you can observe them more than once.
 
 The exact intermediate shape depends on the insertion order; use the order above if reproducing the walkthrough.
 
