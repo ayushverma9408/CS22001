@@ -11,6 +11,7 @@ Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; e
 | [Lab 2](./LAB%202) | SLL deletion; circular linked-list water tank system | C++ solutions added |
 | [Lab 3](./LAB%203) | Polynomial addition using SLL; doubly linked-list insertion/deletion | C++ solutions added |
 | [Lab 4](./LAB%204) | Infix-to-postfix conversion; postfix evaluation | C++ solutions added |
+| [Lab 5](./LAB%205) | Circular queue; min-priority queue using linked list | C++ solutions added |
 | Labs 4–12 | To be added from the original lab sheets | Pending source questions |
 
 ## Compile a C++ solution
