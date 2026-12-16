@@ -30,14 +30,15 @@ vector<string> toPostfix(const string& s) {
             }
             if (!st.empty()) st.pop();
             ++i;
-        } else if (isOp(s[i]) || s[i] == (char)'↑') {
-            char op = (s[i] == (char)'↑') ? '^' : s[i];
+        } else if (isOp(s[i]) || s.compare(i, 3, "\xE2\x86\x91") == 0) {
+            bool arrow = s.compare(i, 3, "\xE2\x86\x91") == 0;
+            char op = arrow ? '^' : s[i];
             while (!st.empty() && st.top() != '(' &&
                    (prec(st.top()) > prec(op) ||
                     (prec(st.top()) == prec(op) && !rightAssoc(op)))) {
                 out.push_back(string(1, st.top())); st.pop();
             }
-            st.push(op); ++i;
+            st.push(op); i += arrow ? 3 : 1;
         } else {
             cerr << "Invalid character in expression.\n";
             return {};
@@ -54,7 +55,7 @@ bool evaluate(const vector<string>& p, double& ans) {
     stack<double> st;
     for (const string& t : p) {
         if (!t.empty() && (isdigit((unsigned char)t[0]) || t[0] == '.')) {
-            try { st.push stod(t); } catch (...) { return false; }
+            try { st.push(stod(t)); } catch (...) { return false; }
         } else {
             if (st.size() < 2) return false;
             double b = st.top(); st.pop();
