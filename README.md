@@ -1,55 +1,25 @@
-# CS22001 — Data Structures and Algorithms Lab
+# CS22001 — Data Structures and Algorithms Laboratory
+B.Tech. CSE | 3rd Semester
 
-> Coursework repository for the CS22001 Data Structures and Algorithms laboratory.
+Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; each programming question has its own source file, explanation, and lab-level README.
 
-This repository contains the C lab exercises currently organised by lab sheet. The original lab numbering is preserved so that programs remain easy to match with the course material.
+## Lab index
 
-## Repository layout
+| Lab | Topics | Status |
+|---|---|---|
+| [Lab 1](./LAB%201) | Introductory algorithms, sorting and linked-list exercises | Existing C source files retained |
+| [Lab 2](./LAB%202) | SLL deletion; circular linked-list water tank system | C++ solutions added |
+| [Lab 3](./LAB%203) | Polynomial addition using SLL; doubly linked-list insertion/deletion | C++ solutions added |
+| Labs 4–12 | To be added from the original lab sheets | Pending source questions |
 
-```text
-CS22001/
-├── LAB 1/
-│   ├── 1-a-insertion-sort.c
-│   ├── 1-b-algo-time.c
-│   └── 2-*.c                 # Singly linked-list exercises
-├── LAB 2/
-│   ├── 1-*.c                 # Linked-list operations
-│   └── 2-*.c                 # Circular linked-list operations
-├── .gitignore
-└── README.md
-```
-
-## Topics
-
-| Lab | Topics |
-|---|---|
-| Lab 1 | Insertion sort, algorithm timing, singly linked lists, list reversal |
-| Lab 2 | Linked-list operations and circular linked lists |
-
-## Compile and run
-
-A C compiler such as GCC is required. Run commands from the repository root:
-
+## Compile a C++ solution
 ```bash
-gcc "LAB 1/1-a-insertion-sort.c" -std=c11 -Wall -Wextra -o insertion_sort
-./insertion_sort
+g++ -std=c++17 -Wall -Wextra -pedantic path/to/file.cpp -o program
+./program
 ```
-
-Compile another exercise by replacing the source-file path and executable name. On Windows, run the generated `.exe` file.
 
 ## Repository conventions
-
-- Keep each lab question in its own source file.
-- Preserve the original lab/question numbering.
-- Use descriptive names for any newly added files.
-- Do not commit compiled executables or temporary IDE files.
-- Add a short comment describing each new exercise.
-
-## Status
-
-This repository contains the exercises currently committed to Labs 1 and 2. More exercises can be added as the course progresses.
-
-## Language and tools
-
-- **Language:** C
-- **Compiler:** GCC / any C11-compatible compiler
+- One independent `.cpp` file per question.
+- Each lab folder contains its own `README.md`.
+- Explanation files describe the approach, edge cases, and time/space complexity.
+- Original Lab 1 C files are retained as submitted; new solutions from Lab 2 onward use C++17.
