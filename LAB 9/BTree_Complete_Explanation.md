@@ -132,3 +132,93 @@ The height is O(log n), because each internal node has multiple children and all
 7. Why can the root have fewer keys than other nodes?
 8. What is root contraction?
 9. Why are B-Trees useful for databases and file systems?
+
+
+---
+
+# Practice Question 2 — B-Tree of Order 5
+
+> This is an additional practice question, not an official lab-sheet question.
+
+## Question
+
+Construct a B-Tree of **order 5** by inserting the following distinct keys in the given order:
+
+`10, 20, 5, 6, 12, 30, 7, 17, 3, 4, 2, 8, 9, 11, 13, 14, 15, 16, 18, 19, 21, 22, 23, 24, 25`
+
+1. Draw the B-Tree after all insertions.
+2. Show the tree after deleting `6, 13, 20, 10` in that order.
+3. Explain every node split during insertion.
+4. During deletion, identify borrowing, merging, predecessor replacement, and root contraction wherever they occur.
+5. Write the inorder traversal after all insertions and after all deletions.
+
+Implement insertion, deletion, search, level-wise display, and inorder traversal.
+
+## 1. What does order 5 mean?
+
+For a B-Tree of order (m=5), the order means the **maximum number of children**, not the maximum number of keys.
+
+| Property | Value |
+|---|---:|
+| Maximum children | (m=5) |
+| Maximum keys | (m-1=4) |
+| Minimum children in a non-root internal node | (lceil m/2\rceil=3) |
+| Minimum keys in a non-root node | (lceil m/2\rceil-1=2) |
+| Keys in a newly overflowed node | 5 |
+| Split | 2 keys left, 1 median promoted, 2 keys right |
+
+The root is a special case: it may have fewer than 2 keys. All leaves must remain at the same level.
+
+**Important distinction:** the earlier program uses minimum degree (t=3), which permits up to 6 children and 5 keys per node. That is not the same as an order-5 B-Tree. This second program uses the order-5 convention above.
+
+## 2. Insertion idea for order 5
+
+A node can hold at most 4 keys. When insertion creates 5 keys:
+1. Promote the middle (third) key to the parent.
+2. Keep the first 2 keys in the left node.
+3. Move the last 2 keys into a new right node.
+4. If the root splits, create a new root containing the promoted key.
+
+This implementation uses bottom-up splitting: it inserts first, then splits an overflowing 5-key node.
+
+## 3. Deletion idea for order 5
+
+A non-root node must retain at least 2 keys.
+- **Leaf deletion:** remove the key directly.
+- **Internal deletion:** replace the key with its inorder predecessor, then delete the predecessor from the leaf.
+- **Borrowing:** if a sibling has more than 2 keys, rotate a key through the parent.
+- **Merging:** if neither sibling can lend, combine a minimum-size node, a parent separator, and an adjacent sibling.
+- **Root contraction:** if the root becomes empty, its only child becomes the new root.
+
+## 4. Code
+
+Use `BTree_Order_5.cpp`. It is a separate implementation from the minimum-degree-(t=3) version, so you can compare the two definitions and their split rules.
+
+## 5. Complexity
+
+For fixed order 5, the tree height is (O(\log n)):
+- Search: (O(\log n))
+- Insertion: (O(\log n))
+- Deletion: (O(\log n))
+- Inorder traversal: (O(n))
+- Level-wise display: (O(n))
+
+## 6. Common exam mistakes
+
+1. Writing “order 5 means 5 keys.” It means at most 5 children and therefore at most 4 keys.
+2. Forgetting the minimum occupancy: 2 keys in each non-root node.
+3. Promoting the wrong key during a split. For 5 keys, promote the third key.
+4. During borrowing, moving the parent separator without rotating the sibling key into the parent.
+5. During merging, forgetting to pull the separator key down from the parent.
+6. Forgetting that the root has different occupancy rules.
+
+## 7. Viva questions
+
+1. What is the difference between B-Tree order and minimum degree?
+2. How many keys can a node of an order-5 B-Tree contain at most?
+3. What is the minimum number of keys in a non-root node of an order-5 B-Tree?
+4. Which key is promoted when a 5-key node splits?
+5. Why are all leaves at the same level?
+6. When do we borrow, and when do we merge?
+7. What happens when the root becomes empty?
+8. Why are B-Trees suitable for disk-based indexing?
