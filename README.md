@@ -18,7 +18,7 @@ Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; e
 | [Lab 9](./LAB%209) | B-Tree insertion, deletion, borrowing, merging and root contraction | Practice template added; confirm with official sheet |
 | [Lab 10](./LAB%2010) | Minimum Spanning Trees: Prim's and Kruskal's Algorithms; minimum-cost network | C++ solutions and explanations added ||
 | [Lab 11](./LAB%2011) | Heap Sort, Randomized Quick Sort and Merge Sort | C++ solutions and detailed traces added |
-| Labs 12 onward | To be added from the original lab sheets | Pending source questions |
+| [Lab 12](./LAB%2012) | BFS on an undirected graph; DFS and edge classification on a directed graph | C++ solutions and detailed traversal traces added |\n| Labs 13 onward | To be added from the original lab sheets | Pending source questions |
 
 ## Compile a C++ solution
 ```bash
