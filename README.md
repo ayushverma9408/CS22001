@@ -10,6 +10,7 @@ Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; e
 | [Lab 1](./LAB%201) | Introductory algorithms, sorting and linked-list exercises | Existing C source files retained |
 | [Lab 2](./LAB%202) | SLL deletion; circular linked-list water tank system | C++ solutions added |
 | [Lab 3](./LAB%203) | Polynomial addition using SLL; doubly linked-list insertion/deletion | C++ solutions added |
+| [Lab 4](./LAB%204) | Infix-to-postfix conversion; postfix evaluation | C++ solutions added |
 | Labs 4–12 | To be added from the original lab sheets | Pending source questions |
 
 ## Compile a C++ solution
