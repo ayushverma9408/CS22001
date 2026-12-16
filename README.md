@@ -14,6 +14,7 @@ Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; e
 | [Lab 5](./LAB%205) | Circular queue; min-priority queue using linked list | C++ solutions added |
 | [Lab 6](./LAB%206) | BST traversals and height; runway reservation using ordered set | C++ solutions added |
 | [Lab 7](./LAB%207) | AVL insertion/deletion; AVL runway reservations with Rank(t) | C++ solutions added |
+| [Lab 8](./LAB%208) | Array reversal in groups; real eigenvalues using shifted QR algorithm | C++ solutions added |
 | Labs 4–12 | To be added from the original lab sheets | Pending source questions |
 
 ## Compile a C++ solution
