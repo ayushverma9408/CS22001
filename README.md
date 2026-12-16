@@ -1,51 +1,55 @@
 # CS22001 — Data Structures and Algorithms Lab
 
-C and C++ implementations of the lab exercises for CS22001.
+> Coursework repository for the CS22001 Data Structures and Algorithms laboratory.
 
-## Repository structure
+This repository contains the C lab exercises currently organised by lab sheet. The original lab numbering is preserved so that programs remain easy to match with the course material.
+
+## Repository layout
 
 ```text
 CS22001/
-├── LAB 1/                 # Introductory algorithms and linked-list exercises
-├── LAB 2/                 # Linked-list and circular linked-list exercises
-├── DSA_Lab_Separate/      # Separate C++ sorting implementations
+├── LAB 1/
+│   ├── 1-a-insertion-sort.c
+│   ├── 1-b-algo-time.c
+│   └── 2-*.c                 # Singly linked-list exercises
+├── LAB 2/
+│   ├── 1-*.c                 # Linked-list operations
+│   └── 2-*.c                 # Circular linked-list operations
 ├── .gitignore
 └── README.md
 ```
 
-## Topics covered
+## Topics
 
-- Basic sorting and algorithm-time exercises
-- Singly linked lists: creation, traversal, reversal and operations
-- Circular linked lists
-- C++ sorting implementations: selection, insertion and bubble sort
+| Lab | Topics |
+|---|---|
+| Lab 1 | Insertion sort, algorithm timing, singly linked lists, list reversal |
+| Lab 2 | Linked-list operations and circular linked lists |
 
-## Working with the code
+## Compile and run
 
-1. Open the required lab folder.
-2. Compile the relevant `.c` file with a C compiler, or the `.cpp` file with a C++ compiler.
-3. Run the generated executable locally.
-
-Example:
+A C compiler such as GCC is required. Run commands from the repository root:
 
 ```bash
-gcc "LAB 1/1-a-insertion-sort.c" -o insertion_sort
+gcc "LAB 1/1-a-insertion-sort.c" -std=c11 -Wall -Wextra -o insertion_sort
 ./insertion_sort
 ```
 
-For a C++ exercise:
+Compile another exercise by replacing the source-file path and executable name. On Windows, run the generated `.exe` file.
 
-```bash
-g++ DSA_Lab_Separate/25_selection_sort.cpp -std=c++17 -o selection_sort
-./selection_sort
-```
+## Repository conventions
 
-## Notes
+- Keep each lab question in its own source file.
+- Preserve the original lab/question numbering.
+- Use descriptive names for any newly added files.
+- Do not commit compiled executables or temporary IDE files.
+- Add a short comment describing each new exercise.
 
-- Each source file is kept as an independent lab exercise.
-- File and folder names retain the original lab numbering for easy matching with coursework.
-- Compiled binaries are not committed; build them locally.
+## Status
 
-## Language
+This repository contains the exercises currently committed to Labs 1 and 2. More exercises can be added as the course progresses.
 
-C · C++
+## Language and tools
+
+- **Language:** C
+- **Compiler:** GCC / any C11-compatible compiler
