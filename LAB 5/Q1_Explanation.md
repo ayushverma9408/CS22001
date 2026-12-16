@@ -16,8 +16,6 @@ The count distinguishes full and empty states unambiguously.
 - **Is Full:** true when count equals array capacity.
 - **Is Empty:** true when count is zero.
 
-<LearningViz type_id="ARRAY_QUEUE_FRONT_REAR" initial_values={{"mode":"circular"}} />
-
 ## Complexity
 | Operation | Time |
 |---|---:|
