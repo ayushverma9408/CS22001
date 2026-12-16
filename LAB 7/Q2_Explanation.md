@@ -15,7 +15,7 @@ Search for t while tracking its in-order predecessor and successor. If either ex
 Search for the exact time, delete it, and rebalance the tree. Subtree sizes and heights are updated during rotations and on the path back from recursion.
 
 ## Rank(t)
-Here Rank(t) means the number of reserved landing times **less than than or equal to t**.
+Here Rank(t) means the number of reserved landing times **less than or equal to t**.
 
 At each node:
 - If t is smaller than the node key, move left.
