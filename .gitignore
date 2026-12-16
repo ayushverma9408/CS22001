@@ -1,0 +1,12 @@
+# Compiled programs
+*.exe
+*.out
+*.o
+*.obj
+*.class
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
