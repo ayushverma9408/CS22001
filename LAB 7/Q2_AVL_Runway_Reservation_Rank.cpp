@@ -102,7 +102,7 @@ int rankTime(Node* root, double t) {
     return ans;
 }
 
-void inorder(Node* root) {
+bool contains(Node* root, double t) {\n    while (root) {\n        if (t < root->key) root = root->left;\n        else if (t > root->key) root = root->right;\n        else return true;\n    }\n    return false;\n}\n\nvoid inorder(Node* root) {
     if (!root) return;
     inorder(root->left);
     cout << root->key << ' ';
@@ -156,7 +156,7 @@ public:
     }
 
     void landed(double t) {
-        if (rankTime(root, t) == rankTime(root, nextafter(t, -numeric_limits<double>::infinity()))) {
+        if (!contains(root, t)) {
             cout << "No reservation found at that exact time.\n";
             return;
         }
