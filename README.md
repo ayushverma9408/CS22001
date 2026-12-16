@@ -16,7 +16,9 @@ Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; e
 | [Lab 7](./LAB%207) | AVL insertion/deletion; AVL runway reservations with Rank(t) | C++ solutions added |
 | [Lab 8](./LAB%208) | Array reversal in groups; real eigenvalues using shifted QR algorithm | C++ solutions added |
 | [Lab 9](./LAB%209) | B-Tree insertion, deletion, borrowing, merging and root contraction | Practice template added; confirm with official sheet |
-| [Lab 10](./LAB%2010) | Minimum Spanning Trees: Prim's and Kruskal's Algorithms; minimum-cost network | C++ solutions and explanations added |\n| Labs 11 onward | To be added from the original lab sheets | Pending source questions |
+| [Lab 10](./LAB%2010) | Minimum Spanning Trees: Prim's and Kruskal's Algorithms; minimum-cost network | C++ solutions and explanations added ||
+| [Lab 11](./LAB%2011) | Heap Sort, Randomized Quick Sort and Merge Sort | C++ solutions and detailed traces added |
+| Labs 12 onward | To be added from the original lab sheets | Pending source questions |
 
 ## Compile a C++ solution
 ```bash
