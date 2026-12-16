@@ -39,14 +39,15 @@ int main() {
                 cout << "Mismatched parentheses.\n"; return 0;
             }
             st.pop(); ++i;
-        } else if (isOp(s[i]) || s[i] == (char)'↑') {
-            char op = (s[i] == (char)'↑') ? '^' : s[i];
+        } else if (isOp(s[i]) || s.compare(i, 3, "\xE2\x86\x91") == 0) {
+            bool arrow = s.compare(i, 3, "\xE2\x86\x91") == 0;
+            char op = arrow ? '^' : s[i];
             while (!st.empty() && st.top() != '(' &&
                    (prec(st.top()) > prec(op) ||
                     (prec(st.top()) == prec(op) && !rightAssoc(op)))) {
                 out.push_back(string(1, st.top())); st.pop();
             }
-            st.push(op); ++i;
+            st.push(op); i += arrow ? 3 : 1;
         } else {
             cout << "Invalid character in expression.\n"; return 0;
         }
