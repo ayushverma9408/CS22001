@@ -1,33 +1,103 @@
 # CS22001 — Data Structures and Algorithms Laboratory
-B.Tech. CSE | 3rd Semester
 
-Solutions are maintained lab-wise. **C++17 is the standard for Lab 2 onward**; each programming question has its own source file, explanation, and lab-level README.
+<p align="center">
+  <strong>National Institute of Technology Silchar</strong><br>
+  B.Tech. Computer Science and Engineering · Third Semester
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Course-CS22001-blue?style=for-the-badge" alt="Course code">
+  <img src="https://img.shields.io/badge/Repository-Laboratory%20Work-informational?style=for-the-badge" alt="Laboratory repository">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge" alt="In progress">
+</p>
+
+## About
+
+This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Data Structures and Algorithms Laboratory (CS22001)**.
+
+**Repository focus:** Implementing fundamental data structures, tree and graph algorithms, sorting, searching, and algorithmic problem-solving through lab exercises.
+
+**Primary tools/language:** C++17 for Lab 2 onward; original Lab 1 C files retained
+
+**L–T–P–C:** Not stated in this README
+
+## Topics covered
+
+- Singly and doubly linked lists; circular linked lists
+- Stacks, queues and priority queues
+- Binary search trees and AVL trees
+- B-Trees and related multiway-tree operations
+- Heap, randomized quick and merge sorting
+- Graph representation, BFS and DFS
+- Minimum spanning trees using Prim's and Kruskal's algorithms
+- Time and space complexity; algorithm tracing
+
+## Repository structure
+
+The repository is organized according to its existing lab folders and practical groupings.
+
+```text
+CS22001/
+├── LAB 1/ ... LAB 12/
+│   ├── question-wise source files
+│   └── README.md
+└── README.md
+```
 
 ## Lab index
 
-| Lab | Topics | Status |
-|---|---|---|
-| [Lab 1](./LAB%201) | Introductory algorithms, sorting and linked-list exercises | Existing C source files retained |
-| [Lab 2](./LAB%202) | SLL deletion; circular linked-list water tank system | C++ solutions added |
-| [Lab 3](./LAB%203) | Polynomial addition using SLL; doubly linked-list insertion/deletion | C++ solutions added |
-| [Lab 4](./LAB%204) | Infix-to-postfix conversion; postfix evaluation | C++ solutions added |
-| [Lab 5](./LAB%205) | Circular queue; min-priority queue using linked list | C++ solutions added |
-| [Lab 6](./LAB%206) | BST traversals and height; runway reservation using ordered set | C++ solutions added |
-| [Lab 7](./LAB%207) | AVL insertion/deletion; AVL runway reservations with Rank(t) | C++ solutions added |
-| [Lab 8](./LAB%208) | Array reversal in groups; real eigenvalues using shifted QR algorithm | C++ solutions added |
-| [Lab 9](./LAB%209) | B-Tree insertion, deletion, borrowing, merging and root contraction | Practice template added; confirm with official sheet |
-| [Lab 10](./LAB%2010) | Minimum Spanning Trees: Prim's and Kruskal's Algorithms; minimum-cost network | C++ solutions and explanations added ||
-| [Lab 11](./LAB%2011) | Heap Sort, Randomized Quick Sort and Merge Sort | C++ solutions and detailed traces added |
-| [Lab 12](./LAB%2012) | BFS on an undirected graph; DFS and edge classification on a directed graph | C++ solutions and detailed traversal traces added |\n| Labs 13 onward | To be added from the original lab sheets | Pending source questions |
+| [Lab 1](./LAB%201) | Introductory algorithms, sorting and linked-list exercises | Original C source files retained |
+| [Lab 2](./LAB%202) | Singly linked-list deletion; circular linked-list water-tank system | C++ solutions |
+| [Lab 3](./LAB%203) | Polynomial addition using SLL; doubly linked-list operations | C++ solutions |
+| [Lab 4](./LAB%204) | Infix-to-postfix conversion; postfix evaluation | C++ solutions |
+| [Lab 5](./LAB%205) | Circular queue; min-priority queue | C++ solutions |
+| [Lab 6](./LAB%206) | BST traversals and height; ordered-set application | C++ solutions |
+| [Lab 7](./LAB%207) | AVL insertion/deletion and rank-based application | C++ solutions |
+| [Lab 8](./LAB%208) | Array reversal in groups; shifted QR algorithm | C++ solutions |
+| [Lab 9](./LAB%209) | B-Tree insertion, deletion, borrowing, merging and root contraction | Practice template; verify against official sheet |
+| [Lab 10](./LAB%2010) | Minimum spanning trees: Prim's and Kruskal's algorithms | C++ solutions and explanations |
+| [Lab 11](./LAB%2011) | Heap Sort, Randomized Quick Sort and Merge Sort | C++ solutions and traces |
+| [Lab 12](./LAB%2012) | BFS and DFS with edge classification | C++ solutions and traversal traces |
+| Labs 13 onward | To be added from original lab sheets | Pending source questions |
 
-## Compile a C++ solution
+## What each lab folder contains
+
+Where relevant to the experiment, lab documentation includes:
+
+- Original problem statement and question numbering.
+- Complete, readable, and runnable source files.
+- Step-by-step explanation of the approach and important concepts.
+- Sample input/output, observations, or screenshots of results.
+- Diagrams, plots, or visualizations where they improve understanding.
+- Time and space complexity for algorithmic programs.
+- Common mistakes, edge cases, and viva questions with answers.
+
+## Setup and running programs
+
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic path/to/file.cpp -o program
 ./program
 ```
 
 ## Repository conventions
-- One independent `.cpp` file per question.
-- Each lab folder contains its own `README.md`.
-- Explanation files describe the approach, edge cases, and time/space complexity.
-- Original Lab 1 C files are retained as submitted; new solutions from Lab 2 onward use C++17.
+
+- C++17 is the standard for Lab 2 onward; Lab 1's original C files are retained.
+- Each question is kept in an independent source file wherever practical.
+- Lab 9's B-Tree practice template is explicitly marked for confirmation against the original assignment sheet.
+- Original lab numbering and question framing are preserved.
+
+- Preserve original assignment numbering and wording wherever possible.
+- Keep each question or experiment in a separate file when practical.
+- Document assumptions whenever an assignment sheet leaves implementation details unspecified.
+- Do not mark an experiment complete until its source, explanation, and result have been checked.
+
+## Author
+
+**Ayush Verma**  
+B.Tech. Computer Science and Engineering · NIT Silchar
+
+---
+
+<p align="center">
+  <sub>CS22001 · Laboratory coursework · NIT Silchar</sub>
+</p>
