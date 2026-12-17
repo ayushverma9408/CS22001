@@ -17,20 +17,23 @@ This repository contains laboratory assignments, practical implementations, expl
 
 **Repository focus:** Implementing fundamental data structures, tree and graph algorithms, sorting, searching, and algorithmic problem-solving through lab exercises.
 
-**Primary tools/language:** C++17 for Lab 2 onward; original Lab 1 C files retained
+**L–T–P–C:** `0-0-3-1.5`  
+**Prerequisite:** Not specified in the published syllabus excerpt  
+**Implementation in this repository:** C++17 for Lab 2 onward; original Lab 1 C files retained
 
-**L–T–P–C:** Not stated in this README
+## Official syllabus (NIT Silchar)
 
-## Topics covered
+The published third-semester Professional Core Laboratory syllabus specifies the following learning areas:
 
-- Singly and doubly linked lists; circular linked lists
-- Stacks, queues and priority queues
-- Binary search trees and AVL trees
-- B-Trees and related multiway-tree operations
-- Heap, randomized quick and merge sorting
-- Graph representation, BFS and DFS
-- Minimum spanning trees using Prim's and Kruskal's algorithms
-- Time and space complexity; algorithm tracing
+- Design and implement linear data structures: singly, doubly, and circular linked lists with standard operations.
+- Implement stacks and queues using arrays and linked lists.
+- Construct and traverse tree and graph data structures using recursive and non-recursive techniques.
+- Work with balanced trees and multiway trees.
+- Apply Insertion, Selection, Merge, Quick, Heap, Counting, and Bucket sort.
+
+## Repository practice coverage
+
+The lab index below documents the assignments and practice work currently organized in this repository, including BST/AVL/B-Tree operations, graph traversals, MST algorithms, and sorting implementations. This practical index is kept separate from the official syllabus summary.
 
 ## Repository structure
 
