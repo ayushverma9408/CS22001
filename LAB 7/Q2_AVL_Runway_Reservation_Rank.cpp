@@ -102,7 +102,16 @@ int rankTime(Node* root, double t) {
     return ans;
 }
 
-bool contains(Node* root, double t) {\n    while (root) {\n        if (t < root->key) root = root->left;\n        else if (t > root->key) root = root->right;\n        else return true;\n    }\n    return false;\n}\n\nvoid inorder(Node* root) {
+bool contains(Node* root, double t) {
+    while (root) {
+        if (t < root->key) root = root->left;
+        else if (t > root->key) root = root->right;
+        else return true;
+    }
+    return false;
+}
+
+void inorder(Node* root) {
     if (!root) return;
     inorder(root->left);
     cout << root->key << ' ';
