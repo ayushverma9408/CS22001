@@ -45,6 +45,7 @@ void dfs(int u) {
 
     for (int v : adj[u]) {
         if (color[v] == 0) {
+            parent[v] = u;
             cout << "Tree edge " << name[u] << " -> " << name[v] << "\n";
             dfs(v);
         } else if (color[v] == 1) {
