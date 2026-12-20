@@ -4,7 +4,7 @@ using namespace std;
 vector<char> name = {'A','B','C','D','E','F','G','H','I','J'};
 vector<vector<int>> adj(10);
 vector<int> color(10, 0), tin(10, -1), tout(10, -1);
-vector<int> order, st;
+vector<int> order, st, parent(10, -1);
 int timerValue = 0;
 
 string colorName(int c) {
@@ -91,9 +91,10 @@ int main() {
     cout << "\n\nEdge classification using DFS timestamps:\n";
     for (auto [u,v] : edges) {
         string type;
-        if (tin[u] < tin[v] && tout[v] < tout[u]) {
-            // A tree edge is recognized by v having u as DFS parent below.
-            type = "forward/tree";
+        if (parent[v] == u) {
+            type = "tree";
+        } else if (tin[u] < tin[v] && tout[v] < tout[u]) {
+            type = "forward";
         } else if (tin[v] < tin[u] && tout[u] < tout[v]) {
             type = "back";
         } else {
