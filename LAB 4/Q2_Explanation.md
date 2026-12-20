@@ -25,3 +25,6 @@ Compact form: `ABC*DEF^/G*-H*+`
 - Forgetting that `^` is right-associative.
 - Popping the opening parenthesis into the output.
 - Treating a multi-character identifier as separate operands.
+## Input assumptions
+
+The parser requires balanced parentheses and explicit binary operators. Multi-character identifiers are treated as one operand. Unary operators and implicit multiplication are outside this implementation's supported expression grammar.
