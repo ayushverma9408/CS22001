@@ -23,6 +23,6 @@ g++ -std=c++17 -Wall -Wextra -pedantic Q3_Merge_Sort.cpp -o merge
 ## Expected final results
 - Q1 sorted array: `8 14 19 26 31 42 53 67 90`
 - Q2 sorted array: `11 22 33 44 55 66 77 88`
-- Q3 sorted array: `3 9 10 27 27 38 43 82`; element-to-element comparisons: **16**.
+- Q3 sorted array: `3 9 10 27 27 38 43 82`; element-to-element comparisons: **17**.
 
 See [Explanation.md](./Explanation.md) for the full construction/extraction trace, partition details, merge trace, complexity and viva questions.
