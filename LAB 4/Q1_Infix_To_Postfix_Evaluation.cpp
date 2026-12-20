@@ -28,7 +28,8 @@ vector<string> toPostfix(const string& s) {
             while (!st.empty() && st.top() != '(') {
                 out.push_back(string(1, st.top())); st.pop();
             }
-            if (!st.empty()) st.pop();
+            if (st.empty()) return {}; // unmatched closing parenthesis
+            st.pop();
             ++i;
         } else if (isOp(s[i]) || s.compare(i, 3, "\xE2\x86\x91") == 0) {
             bool arrow = s.compare(i, 3, "\xE2\x86\x91") == 0;
@@ -45,7 +46,8 @@ vector<string> toPostfix(const string& s) {
         }
     }
     while (!st.empty()) {
-        if (st.top() != '(') out.push_back(string(1, st.top()));
+        if (st.top() == '(') return {}; // unmatched opening parenthesis
+        out.push_back(string(1, st.top()));
         st.pop();
     }
     return out;
@@ -55,7 +57,14 @@ bool evaluate(const vector<string>& p, double& ans) {
     stack<double> st;
     for (const string& t : p) {
         if (!t.empty() && (isdigit((unsigned char)t[0]) || t[0] == '.')) {
-            try { st.push(stod(t)); } catch (...) { return false; }
+            try {
+                size_t used = 0;
+                double value = stod(t, &used);
+                if (used != t.size()) return false; // reject malformed numbers such as 1.2.3
+                st.push(value);
+            } catch (...) {
+                return false;
+            }
         } else {
             if (st.size() < 2) return false;
             double b = st.top(); st.pop();
