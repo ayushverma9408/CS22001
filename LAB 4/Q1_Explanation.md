@@ -26,3 +26,6 @@ Evaluation: `6+2=8`, `5*8=40`, `12/4=3`, `40-3=37`.
 - Division by zero is rejected.
 - Parentheses control the order of operations.
 - This implementation expects a valid arithmetic expression with binary operators and numeric operands.
+## Input assumptions and validation
+
+The parser requires balanced parentheses and numeric operands separated by binary operators. It rejects unmatched parentheses and malformed decimal tokens. Unary plus/minus (for example, `-5`) and implicit multiplication (for example, `2(3+4)`) are not supported by this version; write expressions using explicit binary operations.
