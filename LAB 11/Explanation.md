@@ -78,7 +78,7 @@ Merge Sort divides the array into halves until each subarray has one element, th
 
 | Merge | Values merged | Result in the full array | Comparisons in this merge |
 |---:|---|---|---:|
-| 1 | [38] + [27] | [27,27,43,3,9,82,27,10] | 1 |
+| 1 | [38] + [27] | [27,38,43,3,9,82,27,10] | 1 |
 | 2 | [43] + [3] | [27,38,3,43,9,82,27,10] | 1 |
 | 3 | [27,38] + [3,43] | [3,27,38,43,9,82,27,10] | 3 |
 | 4 | [9] + [82] | [3,27,38,43,9,82,27,10] | 1 |
