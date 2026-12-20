@@ -84,9 +84,9 @@ Merge Sort divides the array into halves until each subarray has one element, th
 | 4 | [9] + [82] | [3,27,38,43,9,82,27,10] | 1 |
 | 5 | [27] + [10] | [3,27,38,43,9,82,10,27] | 1 |
 | 6 | [9,82] + [10,27] | [3,27,38,43,9,10,27,82] | 3 |
-| 7 | [3,27,38,43] + [9,10,27,82] | [3,9,10,27,27,38,43,82] | 6 |
+| 7 | [3,27,38,43] + [9,10,27,82] | [3,9,10,27,27,38,43,82] | 7 |
 
-**Total comparisons = 1 + 1 + 3 + 1 + 1 + 3 + 6 = 16.**
+**Total comparisons = 1 + 1 + 3 + 1 + 1 + 3 + 7 = 17.**
 
 **Final sorted array:** `[3, 9, 10, 27, 27, 38, 43, 82]`.
 
@@ -110,4 +110,4 @@ Merge Sort divides the array into halves until each subarray has one element, th
 7. **When does Quick Sort reach O(n²)?** When partitions are repeatedly highly unbalanced.
 8. **Is Merge Sort stable?** Yes, when equal elements from the left half are taken first.
 9. **Why does Merge Sort need O(n) extra space?** To hold temporary arrays while merging.
-10. **How many comparisons did this Merge Sort perform?** 16 under the stated element-to-element counting convention.
+10. **How many comparisons did this Merge Sort perform?** 17 under the stated element-to-element counting convention.
