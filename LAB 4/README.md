@@ -1,6 +1,6 @@
 # Lab 4 — Infix and Postfix Expressions
 
-**Course:** Data Structures and Algorithm (CS223)  
+**Course:** Data Structures and Algorithms Laboratory (CS22001)  
 **Programme:** B.Tech. CSE, 3rd Semester, Section A  
 **Date:** 21/08/2026  
 **Language:** C++17
